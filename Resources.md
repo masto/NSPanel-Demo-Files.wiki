@@ -1,12 +1,13 @@
 Mostly a collection of links.
 
-# Documentation and software support
+# Documentation and code
 
 * Blakadder's series of posts
   * [Review](https://blakadder.com/sonoff-nspanel/)
   * [Hardware teardown](https://blakadder.com/nspanel-teardown/)
   * [Reverse engineering and installing Tasmota](https://blakadder.com/nspanel-hacking/)
 * jesserockz' [ESPHome support for the Sonoff UI](https://github.com/esphome/esphome/pull/2702)
+* [ESPHome feature request](https://github.com/esphome/feature-requests/issues/1469) for NSPanel support (usually best to keep these on-topic; use the community resources below for discussion)
 
 # Communities
 
