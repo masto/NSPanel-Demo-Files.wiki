@@ -1,4 +1,4 @@
-Welcome to the NSPanel-Demo-Files wiki!
+Welcome to the NSPanel custom UI wiki!
 
 Here you can find some additional information and [resources](Resources) for customizing your NSPanel user interface.
 
@@ -8,5 +8,7 @@ This would be a good place to explain the difference between:
 * Using it with the stock interface/HMI, but with custom ESPHome or Tasmota firmware
 * A fully custom HMI with ESPHome or Tasmota
 
-* [Tips, Tricks, and How-Tos](How To)
+# Additional Information
+
+* [Tips, Tricks, and How-Tos](HowTo)
 * [Unanswered Questions](Questions)
