@@ -10,6 +10,7 @@ This would be a good place to explain the difference between:
 
 # Additional Information
 
+* [Resources](Resources) - blog posts, forums, Discords, etc.
 * [Tips, Tricks, and How-Tos](HowTo)
 * [Unanswered Questions](Questions)
 
