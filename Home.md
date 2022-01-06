@@ -1,6 +1,6 @@
 Welcome to the NSPanel-Demo-Files wiki!
 
-Here you can find some additional information and resources for customizing your NSPanel user interface.
+Here you can find some additional information and [resources](Resources) for customizing your NSPanel user interface.
 
 This would be a good place to explain the difference between:
 
