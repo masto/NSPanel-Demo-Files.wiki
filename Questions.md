@@ -1,0 +1,1 @@
+This is a list of things the community hasn't figured out yet. Please don't fill this up with random questions, just things that are under active investigation. If you're looking to get help with something, please ask in a [forum or Discord](Resources#communities).
