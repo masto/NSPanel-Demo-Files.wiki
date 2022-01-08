@@ -16,4 +16,5 @@ This would be a good place to explain the difference between:
 
 # More Examples
 * https://github.com/marcfager/nspanel-mf - Custom HMI controlled by ESPHome for the Sonoff NSPanel. Includes media player card and home screen with weather data and clock.
+* https://community.home-assistant.io/t/nspanel-and-home-assistant-widgets-need-help/362132 Tasmota and HA update Widgets by HA Automations Coded examples, by Chris Hemmings
 * Add links to your HMIs here...
