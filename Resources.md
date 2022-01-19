@@ -12,5 +12,6 @@ Mostly a collection of links.
 # Communities
 
 * [Unofficial Nextion User Forum](http://unofficialnextion.com) and [Discord](https://discord.gg/98V7qp4)
+* ESPHome [Forum](https://community.home-assistant.io/c/esphome/)
 * ESPHome [Discord](https://discord.gg/KhAMKrd)
 * Home Assistant community [topic](https://community.home-assistant.io/t/sonoff-nspanel-smart-scene-wall-switch-by-itead-coming-soon-on-kickstarter)
