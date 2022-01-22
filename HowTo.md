@@ -14,4 +14,3 @@
               - lambda: 'id(disp1).upload_tft();'
               - switch.turn_off: tft_update
     The crucial piece here is the 16ms delay that forces asynchronous action.
-* Something else
