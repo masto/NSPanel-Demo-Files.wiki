@@ -10,11 +10,11 @@
   # Update Display switch
   switch:  
     - platform: template
-          name: Update TFT display
-          id: tft_update
-          turn_on_action:
-              - delay: 16ms
-              - lambda: 'id(disp1).upload_tft();'
-              - switch.turn_off: tft_update
+      name: Update TFT display
+      id: tft_update
+      turn_on_action:
+        - delay: 16ms
+        - lambda: 'id(disp1).upload_tft();'
+        - switch.turn_off: tft_update
 ```
     The crucial piece here is the 16ms delay that forces asynchronous action.
