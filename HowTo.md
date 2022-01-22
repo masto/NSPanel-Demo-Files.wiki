@@ -6,6 +6,7 @@
   * [YouTube video](https://youtu.be/zndPIPLRjb8) with a walkthrough of how to use this to turn off the screen
 * TFT uploads with MQTT (thanks to [ESPHome Discord](https://discord.com/channels/429907082951524364/934248971805814835/934253415155007489))
   *   
+```
   # Update Display switch
   switch:  
     - platform: template
@@ -15,4 +16,5 @@
               - delay: 16ms
               - lambda: 'id(disp1).upload_tft();'
               - switch.turn_off: tft_update
+```
     The crucial piece here is the 16ms delay that forces asynchronous action.
